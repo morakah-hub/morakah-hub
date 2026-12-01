@@ -48,7 +48,7 @@ Side projects where I pick the question and run the experiments, and AI agents w
 | Project | Description |
 | --- | --- |
 | [Vikings in Debt](https://morakah-hub.github.io/fun/vikings-in-debt.html) | A funny low-poly 3D Viking raiding game that runs in the browser (three.js). Playable beta. |
-| bai lab | Brain-inspired AI that learns only from "right" or "wrong". Took my first spiking brain from 30% to 98% on handwritten digits. |
+| bai lab | Brain-inspired AI that learns only from "right" or "wrong". Took my first spiking brain from 30% to 98% on 8×8 handwritten digits, and 95% on MNIST. |
 
 ---
 
