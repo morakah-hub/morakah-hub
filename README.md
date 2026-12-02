@@ -36,7 +36,7 @@ I'm a second-year mechanical engineering student and an airframe structures engi
 
 | Project | Description |
 | --- | --- |
-| 🦾 [**TIWIZI Robotics**](https://github.com/morakah-hub/TIWIZI-Robotics) | My robot-arm simulation lab: a 7-joint Franka Panda in MuJoCo with PID, MPC and computed-torque control, collision-aware motion planning, and contact-only pick-and-place (120/120 placements within 10 mm, up to 1.15 kg). Found a MuJoCo collision bug along the way, now reported upstream. Coded with AI agents I direct. |
+| 🦾 [**TIWIZI Robotics**](https://github.com/morakah-hub/TIWIZI-Robotics) | My robot-arm simulation lab: a 7-joint Franka Panda in MuJoCo with PID, MPC and computed-torque control, collision-aware motion planning, contact-only pick-and-place (120/120 placements within 10 mm, up to 1.15 kg), recovery when a coworker moves the part, and a learned dynamics model (world model) trained on a desktop GPU. Found a MuJoCo collision bug along the way, now reported upstream. Coded with AI agents I direct. |
 | [CNC Router](https://github.com/morakah-hub/cnc-router-umass-aero) | Getting the UMass Aeronautics airframe team off manual carbon fiber cutting. Designed a router from scratch, then sourced a used machine instead and documented why. Now cutting foam for our CF molds, with a spindle and dust-vacuum upgrade next so it can cut CF sheets. |
 | [PromptoPal](https://github.com/morakah-hub/Helper-Robot) | Assistive robot that finds a person at scheduled times and prompts them to start daily tasks, built to help people with disabilities get started on their routines. Two-person project; I designed the chassis in Onshape and the power and motor-drive circuitry, and did the wiring and fabrication. Now fully assembled. |
 | [Line Tracking Robot](https://github.com/morakah-hub/line-tracking-robot) | Line-following robot I competed with for OBK Robotics, the club I founded in high school. 1st place at the 15th Arab Robotics Competition (50 teams) and the 16th Qatar Schools Robotics Competition. **My role:** edited and tuned its code, upgraded its motors, kept it running with repairs (motor soldering, tires), and handled the team logistics. The robot itself was inherited, not designed by me. |
@@ -68,7 +68,7 @@ Side projects where I pick the question and run the experiments, and AI agents w
 
 ## Currently working on
 
-- Building **TIWIZI Robotics**; next, the arm learns a model of its own dynamics
+- Building **TIWIZI Robotics**: the arm now has a learned model of its own dynamics; next is keeping it accurate beyond half a second
 - Getting **AWRAS 1.3** ready for its first flight, with the autonomous guidance from HackUMass on board
 - Upgrading the team's CNC router with a new spindle and a carbon fiber dust vacuum, so it can cut CF sheets
 - Testing **PromptoPal**, now that it's fully assembled
